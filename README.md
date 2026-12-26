@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0070-climbing-stairs) |
+| [0172-factorial-trailing-zeroes](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/manali-mahadik-10/manali-mahadik-10-DSA_LeetCode/tree/master/0231-power-of-two) |
